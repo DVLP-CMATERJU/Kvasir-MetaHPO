@@ -1,0 +1,14 @@
+# experiment outputs
+runs/
+runs_*/
+logs/
+figures/
+figures_*/
+combined_runs/
+*.pth
+results_summary.csv
+# python / env
+__pycache__/
+*.pyc
+venv/
+.venv/

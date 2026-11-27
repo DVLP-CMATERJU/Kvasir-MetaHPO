@@ -1,0 +1,7 @@
+torch>=2.1
+segmentation-models-pytorch>=0.3.3
+albumentations>=1.4
+opencv-python-headless
+mealpy>=3.0.1
+numpy
+matplotlib
